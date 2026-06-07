@@ -1,0 +1,13 @@
+{
+  "name": "hancom-hwpx-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "bin": {
+    "hancom-hwpx-mcp": "./server.js"
+  },
+  "scripts": {
+    "inspect": "node server.js --call inspect_hwpx",
+    "validate": "node server.js --call validate_hwpx"
+  }
+}
